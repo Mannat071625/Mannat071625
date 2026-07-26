@@ -11,7 +11,6 @@
 - 🚀 Exploring new technologies one project at a time.
 - 🌿 Always learning something new.
 
----
 
 ## 💻 Technologies I use
 
